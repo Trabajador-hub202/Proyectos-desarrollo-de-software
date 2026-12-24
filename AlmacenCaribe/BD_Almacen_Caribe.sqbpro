@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="C:/Users/rgnsm/BD_Almacen_Caribe.db" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="1"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="2128"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><current_table name="4,17:mainElectrodomesticos"/><default_encoding codec=""/><browse_table_settings><table schema="main" name="Electrodomesticos" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_"><sort/><column_widths><column index="1" value="40"/><column index="2" value="51"/><column index="3" value="71"/><column index="4" value="48"/><column index="5" value="54"/><column index="6" value="79"/><column index="7" value="76"/><column index="8" value="48"/><column index="9" value="63"/><column index="10" value="93"/><column index="11" value="73"/><column index="12" value="73"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name="SQL 1">/*crear tabla*/
+CREATE TABLE Electrodomesticos(
+								ID INTEGER PRIMARY KEY,
+								Codigo INTEGER NOT NULL,
+								Categoria TEXT NOT NULL,
+								Marca TEXT NOT NULL,
+								Modelo TEXT NOT NULL,
+								Existencias INTEGER NOT NULL,
+								Proveedor TEXT NOT NULL,
+								Precio REAL NOT NULL,
+								Garantia INTEGER NOT NULL,
+								Fechaingreso DATE NOT NULL,
+								campoexu TEXT NOT NULL,
+								campoexd TEXT NOT NULL 
+);
+
+/*Eliminar tabla*/
+DROP TABLE Electrodomesticos</sql><sql name="SQL 2">/* insertar datos en la tabla  */
+									
+
+INSERT INTO Electrodomesticos (Codigo, Categoria, Marca, Modelo, Existencias, Proveedor , Precio, Garantia,Fechaingreso,campoexu,campoexd)
+				VALUES (1000, 'Lavadora','WHIRLPOOL','FFB47',4,'WHIRLPOOL',349,'1','2024-01-08',5,'negra'),
+				(1001, 'Lavadora','WHIRLPOOL','FFB21',6,'WHIRLPOOL',442,'2','2024-03-15',8,'gris'),
+				(1020, 'Lavadora','WHIRLPOOL','FFB34',8,'WHIRLPOOL',429,'1','2024-04-30',8,'negra'),
+				(1011, 'Lavadora','WHIRLPOOL','FFB02',2,'WHIRLPOOL',239,'1','2024-02-22',3,'blanca'),
+				(1030, 'Licuadora','BLACK+DECKER','BL48',3,'BLACK+DECKER',30,'2','2024-02-21',4,'negra'),
+				(1041, 'Licuadora','BLACK+DECKER','BL24',2,'BLACK+DECKER',25,'1','2024-04-24',2,'negra'),
+				(1200, 'Licuadora','BLACK+DECKER','BL12',8,'BLACK+DECKER',20,'1','2024-05-04',2,'blanca'),
+				(1121, 'Licuadora','WHIRLPOOL','BL72',9,'BLACK+DECKER',27,'1','2024-04-11',4,'blanca'),
+				(1050, 'Refrigeradoras','WHIRLPOOL','WR56',2,'WHIRLPOOL',370,'2','2024-05-31',2,4),
+				(1221, 'Refrigeradoras','WHIRLPOOL','WR31',1,'WHIRLPOOL',332,'1','2024-01-26',1,5),
+				(1673, 'Refrigeradoras','WHIRLPOOL','WR19',2,'WHIRLPOOL',249,'1','2024-02-21',1,3),
+				(1009, 'Refrigeradoras','WHIRLPOOL','WR25',5,'WHIRLPOOL',402,'2','2024-06-04',2,6),
+				(1019, 'Refrigeradoras','WHIRLPOOL','WR84',7,'WHIRLPOOL',288,'1','2024-05-18',1,5),
+				(1028, 'Refrigeradoras','WHIRLPOOL','WR02',4,'WHIRLPOOL',359,'2','2024-04-12',2,4),
+				(1572, 'Cocinas','WHIRLPOOL','LW89',2,'WHIRLPOOL',355,'2','2024-02-04',6,'GAS'),
+				(1081, 'Cocinas','WHIRLPOOL','LW31',4,'WHIRLPOOL',299,'1','2024-03-05',4,'ELECTRICA'),
+				(1019, 'Cocinas','WHIRLPOOL','LW99',2,'WHIRLPOOL',334,'1','2024-05-04',4,'GAS'),
+				(1004, 'Cocinas','WHIRLPOOL','LW19',1,'WHIRLPOOL',321,'1','2024-05-11',4,'GAS'),
+				(1359, 'Cocinas','WHIRLPOOL','LW24',5,'WHIRLPOOL',329,'1','2024-04-12',4,'GAS'),
+				(1193, 'Cocinas','WHIRLPOOL','LW21',6,'WHIRLPOOL',366,'2','2024-02-22',6,'ELECTRICA');
+				
+			
+				
+				</sql><sql name="SQL 3">/*consultas a la tabla*/
+</sql><current_tab id="1"/></tab_sql></sqlb_project>
